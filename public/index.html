@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Smart Parking (Live)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>College Smart Parking</h1>
+            <p>Live status updates for all users.</p>
+        </header>
+        <main>
+            <div class="legend">
+                <div><span class="box available"></span> Available</div>
+                <div><span class="box occupied"></span> Occupied</div>
+                <div><span class="box allocated"></span> Your Slot</div>
+                <div><span class="box allocated-other"></span> Reserved</div>
+            </div>
+            <div id="parking-lot" class="parking-lot">
+                </div>
+            <div id="user-panel" class="user-panel">
+                <h2 id="status-message">Connecting to parking system...</h2>
+                <p id="slot-info"></p>
+                <button id="confirm-parking-btn" disabled>I Have Parked</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
